@@ -23,7 +23,7 @@
      "movement": "Gathering"
     },
     {
-     "file": "_T1A9080.jpg",
+     "file": "_T1A9077.jpg",
      "movement": "Gathering"
     },
     {
@@ -199,6 +199,10 @@
      "movement": "The Walk"
     },
     {
+     "file": "_T1A9264.jpg",
+     "movement": "The Walk"
+    },
+    {
      "file": "_T1A9268.jpg",
      "movement": "The Walk"
     },
@@ -208,6 +212,10 @@
     },
     {
      "file": "_T1A9307.jpg",
+     "movement": "The Walk"
+    },
+    {
+     "file": "_T1A9308.jpg",
      "movement": "The Walk"
     },
     {
@@ -276,6 +284,10 @@
     },
     {
      "file": "_T1A9347.jpg",
+     "movement": "The Walk"
+    },
+    {
+     "file": "_T1A9348.jpg",
      "movement": "The Walk"
     },
     {
@@ -1023,13 +1035,7 @@
      "file": "_T1A9914.jpg"
     },
     {
-     "file": "_T1A9921.jpg"
-    },
-    {
-     "file": "_T1A9924.jpg"
-    },
-    {
-     "file": "_T1A9925.jpg"
+     "file": "_T1A9932.jpg"
     },
     {
      "file": "_T1A9933.jpg"
@@ -1062,9 +1068,6 @@
      "file": "_T1A9963.jpg"
     },
     {
-     "file": "_T1A9964.jpg"
-    },
-    {
      "file": "_T1A9965.jpg"
     },
     {
@@ -1077,21 +1080,6 @@
      "file": "_T1A9992.jpg"
     },
     {
-     "file": "_T1A0017.jpg"
-    },
-    {
-     "file": "_T1A0020.jpg"
-    },
-    {
-     "file": "_T1A0022.jpg"
-    },
-    {
-     "file": "_T1A0033.jpg"
-    },
-    {
-     "file": "_T1A0035.jpg"
-    },
-    {
      "file": "_T1A0040.jpg"
     },
     {
@@ -1099,12 +1087,6 @@
     },
     {
      "file": "_T1A0051.jpg"
-    },
-    {
-     "file": "_T1A0055.jpg"
-    },
-    {
-     "file": "_T1A0061.jpg"
     },
     {
      "file": "_T1A0064.jpg"
@@ -1143,33 +1125,6 @@
      "file": "_T1A0113.jpg"
     },
     {
-     "file": "_T1A0124.jpg"
-    },
-    {
-     "file": "_T1A0130.jpg"
-    },
-    {
-     "file": "_T1A0131.jpg"
-    },
-    {
-     "file": "_T1A0134.jpg"
-    },
-    {
-     "file": "_T1A0136.jpg"
-    },
-    {
-     "file": "_T1A0140.jpg"
-    },
-    {
-     "file": "_T1A0141.jpg"
-    },
-    {
-     "file": "_T1A0144.jpg"
-    },
-    {
-     "file": "_T1A0147.jpg"
-    },
-    {
      "file": "_T1A0152.jpg"
     },
     {
@@ -1189,47 +1144,23 @@
   {
    "id": "low-fire",
    "title": "Low Fire",
-   "deck": "Hat off, seated in the ferns beside the smoking cauldron. The quiet, shadowed set.",
+   "deck": "Seated in the ferns beside the smoking cauldron. The quiet, shadowed set.",
    "icon": "candle",
    "frames": [
     {
-     "file": "_T1A0226.jpg"
-    },
-    {
-     "file": "_T1A0245.jpg"
-    },
-    {
-     "file": "_T1A0247.jpg"
-    },
-    {
-     "file": "_T1A0248.jpg"
-    },
-    {
-     "file": "_T1A0249.jpg"
-    },
-    {
-     "file": "_T1A0252.jpg"
-    },
-    {
-     "file": "_T1A0264.jpg"
-    },
-    {
-     "file": "_T1A0266.jpg"
+     "file": "_T1A0268.jpg"
     },
     {
      "file": "_T1A0269.jpg"
     },
     {
-     "file": "_T1A0270.jpg"
-    },
-    {
-     "file": "_T1A0277.jpg"
-    },
-    {
-     "file": "_T1A0279.jpg"
+     "file": "_T1A0275.jpg"
     },
     {
      "file": "_T1A0280.jpg"
+    },
+    {
+     "file": "_T1A0286.jpg"
     },
     {
      "file": "_T1A0292.jpg"
@@ -1244,22 +1175,31 @@
      "file": "_T1A0304.jpg"
     },
     {
-     "file": "_T1A0312.jpg"
+     "file": "_T1A0337.jpg"
     },
     {
-     "file": "_T1A0313.jpg"
+     "file": "_T1A0344.jpg"
     },
     {
-     "file": "_T1A0315.jpg"
+     "file": "_T1A0347.jpg"
     },
     {
-     "file": "_T1A0371.jpg"
+     "file": "_T1A0352.jpg"
     },
     {
-     "file": "_T1A0391.jpg"
+     "file": "_T1A0356.jpg"
     },
     {
-     "file": "_T1A0397.jpg"
+     "file": "_T1A0357.jpg"
+    },
+    {
+     "file": "_T1A0364.jpg"
+    },
+    {
+     "file": "_T1A0394.jpg"
+    },
+    {
+     "file": "_T1A0405.jpg"
     }
    ]
   },
@@ -1269,6 +1209,9 @@
    "deck": "The iron tripod. Hat, staff and cauldron, backlit through the yellow leaves.",
    "icon": "crystal-ball",
    "frames": [
+    {
+     "file": "_T1A0469.jpg"
+    },
     {
      "file": "_T1A0478.jpg"
     },
@@ -1285,10 +1228,16 @@
      "file": "_T1A0508.jpg"
     },
     {
+     "file": "_T1A0510.jpg"
+    },
+    {
      "file": "_T1A0511.jpg"
     },
     {
      "file": "_T1A0516.jpg"
+    },
+    {
+     "file": "_T1A0517.jpg"
     },
     {
      "file": "_T1A0520.jpg"
@@ -1327,28 +1276,10 @@
      "file": "_T1A0561.jpg"
     },
     {
-     "file": "_T1A0568.jpg"
-    },
-    {
-     "file": "_T1A0580.jpg"
-    },
-    {
-     "file": "_T1A0583.jpg"
-    },
-    {
-     "file": "_T1A0589.jpg"
-    },
-    {
-     "file": "_T1A0594.jpg"
-    },
-    {
-     "file": "_T1A0595.jpg"
-    },
-    {
-     "file": "_T1A0599.jpg"
-    },
-    {
      "file": "_T1A0602.jpg"
+    },
+    {
+     "file": "_T1A0603.jpg"
     },
     {
      "file": "_T1A0604.jpg"
@@ -1375,10 +1306,10 @@
      "file": "_T1A0612.jpg"
     },
     {
-     "file": "_T1A0615.jpg"
+     "file": "_T1A0613.jpg"
     },
     {
-     "file": "_T1A0616.jpg"
+     "file": "_T1A0614.jpg"
     },
     {
      "file": "_T1A0617.jpg"
@@ -1434,13 +1365,13 @@
      "file": "_T1A0670.jpg"
     },
     {
-     "file": "_T1A0675.jpg"
-    },
-    {
-     "file": "_T1A0676.jpg"
+     "file": "_T1A0672.jpg"
     },
     {
      "file": "_T1A0679.jpg"
+    },
+    {
+     "file": "_T1A0680.jpg"
     },
     {
      "file": "_T1A0685.jpg"
@@ -1450,12 +1381,6 @@
     },
     {
      "file": "_T1A0695.jpg"
-    },
-    {
-     "file": "_T1A0700.jpg"
-    },
-    {
-     "file": "_T1A0703.jpg"
     },
     {
      "file": "_T1A0716.jpg"
@@ -1500,9 +1425,6 @@
     },
     {
      "file": "_T1A0833.jpg"
-    },
-    {
-     "file": "_T1A0840.jpg"
     },
     {
      "file": "_T1A0861.jpg"

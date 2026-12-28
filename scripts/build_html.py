@@ -125,6 +125,12 @@ html = f"""<!doctype html>
 <style>
 {CSS}
 </style>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KWJ2F3HR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
 </head>
 <body>
 <header class="hero">
